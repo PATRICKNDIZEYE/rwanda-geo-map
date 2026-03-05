@@ -1,0 +1,90 @@
+{
+  "name": "rwanda-geo-map",
+  "version": "1.0.0",
+  "description": "Rwanda administrative boundary GeoJSON data + React/Leaflet map component — provinces to villages (14,815 villages). Stop wasting time hunting for Rwanda GIS data.",
+  "keywords": [
+    "rwanda",
+    "geojson",
+    "map",
+    "react",
+    "leaflet",
+    "gis",
+    "administrative",
+    "provinces",
+    "districts",
+    "sectors",
+    "cells",
+    "villages",
+    "africa"
+  ],
+  "author": "AZULTECH",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/azultech/rwanda-geo-map"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./data": {
+      "types": "./dist/data.d.ts",
+      "import": "./dist/data.js",
+      "require": "./dist/data.cjs"
+    },
+    "./data/provinces": "./data/provinces.json",
+    "./data/villages": "./data/villages.json",
+    "./data/admin-lookup": "./data/admin-lookup.json"
+  },
+  "files": [
+    "dist",
+    "data"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "convert": "node scripts/convert-shapefile.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "leaflet": ">=1.7",
+    "react": ">=17",
+    "react-dom": ">=17",
+    "react-leaflet": ">=4"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": false
+    },
+    "react-dom": {
+      "optional": false
+    },
+    "leaflet": {
+      "optional": true
+    },
+    "react-leaflet": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/geojson": "^7946.0.14",
+    "@types/leaflet": "^1.9.14",
+    "@types/node": "^20.11.5",
+    "@types/react": "^18.2.48",
+    "@types/react-leaflet": "^3.0.0",
+    "leaflet": "^1.9.4",
+    "proj4": "^2.20.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-leaflet": "^4.2.1",
+    "shpjs": "^6.2.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3"
+  }
+}
