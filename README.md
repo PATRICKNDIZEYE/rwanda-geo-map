@@ -1,7 +1,7 @@
 # rwanda-geo-map
 
 Rwanda administrative boundary data + React map component.
-Stop wasting time hunting for Rwanda GIS data — provinces → districts → sectors → cells → **14,815 villages**, all in WGS84 GeoJSON, ready to use.
+Rwanda GIS data — provinces → districts → sectors → cells → **14,815 villages**, all in WGS84 GeoJSON, ready to use.
 
 ---
 
