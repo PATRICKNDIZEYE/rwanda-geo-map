@@ -220,6 +220,3 @@ Village boundaries from Rwanda Natural Resources Authority (RNRA), originally pr
 
 ---
 
-## License
-
-MIT © AZULTECH
