@@ -5,7 +5,7 @@ import type { AdminLookup, AdminOption, AdminRow } from '../types.js';
  * into an array of AdminRow objects.
  */
 export function parseAdminCsv(csvText: string): AdminRow[] {
-  const lines = csvText.trim().split('\n');
+  const lines = csvText.trim().split(/\r?\n/);
   if (lines.length < 2) return [];
 
   const header = lines[0].replace(/"/g, '').split(',') as Array<keyof AdminRow>;

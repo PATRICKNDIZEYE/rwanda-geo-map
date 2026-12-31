@@ -17,3 +17,8 @@ test('builds an entry for every level', () => {
   );
   assert.deepEqual(Object.values(lookup).map((e) => e.type).sort(), ['cell', 'district', 'province', 'sector', 'village']);
 });
+
+test('reads files with Windows line endings', () => {
+  const rows = parseAdminCsv(`${HEADER}\r\n1,Kigali,11,Nyarugenge,1101,Gitega,110101,Akabahizi,11010102,Gihanga\r\n`);
+  assert.equal(rows[0].village_name, 'Gihanga');
+});
