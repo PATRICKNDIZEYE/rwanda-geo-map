@@ -233,3 +233,14 @@ Village boundaries from Rwanda Natural Resources Authority (RNRA), originally pr
 
 ---
 
+### Known issue
+
+Three of the 14,815 villages in `villages.json` carry the wrong province code or name, as they do in the source. They are in Nyarugenge, Ngororero and Kayonza districts. `admin-lookup.json` is correct, so prefer it when you need a village's province.
+
+## Development
+
+```bash
+npm install
+npm run typecheck
+npm test          # builds, then checks the functions and the data
+```
