@@ -25,3 +25,22 @@ test('lists the districts of a province', () => {
 test('writes the path from province to village', () => {
   assert.equal(resolveAdminPath(lookup, '11010102'), 'Kigali Town/Umujyi wa Kigali / Nyarugenge / Gitega / Akabahizi / Gihanga');
 });
+
+test('returns nothing for zero or negative limits', () => {
+  assert.deepEqual(searchAdmin(lookup, 'kabeza', { limit: 0 }), []);
+  assert.deepEqual(searchAdmin(lookup, 'kabeza', { limit: -1 }), []);
+});
+
+test('sorts prefix matches alphabetically', () => {
+  const names = searchAdmin(lookup, 'ny', { level: 'district', limit: 20 }).map((m) => m.name);
+  assert.deepEqual(names, [...names].sort((a, b) => a.localeCompare(b)));
+});
+
+test('returns empty string for unknown codes and terminates on cycles', () => {
+  assert.equal(resolveAdminPath(lookup, '99999999'), '');
+  const cyclic = {
+    a: { type: 'district', name: 'A', province: 'b' },
+    b: { type: 'district', name: 'B', province: 'a' },
+  };
+  assert.equal(resolveAdminPath(cyclic, 'a'), 'B / A');
+});
