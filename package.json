@@ -50,7 +50,8 @@
     "build": "tsup",
     "dev": "tsup --watch",
     "convert": "node scripts/convert-shapefile.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs"
   },
   "peerDependencies": {
     "leaflet": ">=1.7",
