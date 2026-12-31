@@ -5,7 +5,7 @@
   },
   "2": {
     "type": "province",
-    "name": "Kigali Town/Umujyi wa Kigali"
+    "name": "South/Amajyepfo"
   },
   "3": {
     "type": "province",
@@ -17,7 +17,7 @@
   },
   "5": {
     "type": "province",
-    "name": "West/Iburengerazuba"
+    "name": "East/Iburasirazuba"
   },
   "11": {
     "type": "district",
@@ -2942,7 +2942,7 @@
     "name": "Rugarama",
     "sector": "1108",
     "district": "11",
-    "province": "2"
+    "province": "1"
   },
   "110901": {
     "type": "cell",
@@ -20088,7 +20088,7 @@
     "cell": "110804",
     "sector": "1108",
     "district": "11",
-    "province": "2"
+    "province": "1"
   },
   "11080402": {
     "type": "village",
@@ -72872,7 +72872,7 @@
     "cell": "350801",
     "sector": "3508",
     "district": "35",
-    "province": "5"
+    "province": "3"
   },
   "35080104": {
     "type": "village",
@@ -120024,7 +120024,7 @@
     "cell": "540203",
     "sector": "5402",
     "district": "54",
-    "province": "1"
+    "province": "5"
   },
   "54020309": {
     "type": "village",
