@@ -1,4 +1,4 @@
-import type { AdminLookup, AdminOption, AdminRow } from '../types.js';
+import type { AdminLevel, AdminLookup, AdminOption, AdminRow } from '../types.js';
 
 /** Split one CSV line, keeping commas that are inside quotes. */
 function splitCsvLine(line: string): string[] {
@@ -151,4 +151,38 @@ export function resolveAdminPath(lookup: AdminLookup, code: string): string {
     else { break; }
   }
   return parts.join(' / ');
+}
+
+export interface AdminMatch extends AdminOption {
+  level: AdminLevel;
+  path: string;
+}
+
+/**
+ * Find places by name at any level. Case and accents are ignored, and names
+ * that match exactly come before names that only start with the text.
+ */
+export function searchAdmin(
+  lookup: AdminLookup,
+  text: string,
+  options: { level?: AdminLevel; limit?: number } = {},
+): AdminMatch[] {
+  const { level, limit = 20 } = options;
+  const plain = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
+  const wanted = plain(text);
+  if (!wanted) return [];
+  const exact: string[] = [];
+  const starts: string[] = [];
+  for (const [code, entry] of Object.entries(lookup)) {
+    if (level && entry.type !== level) continue;
+    const name = plain(entry.name);
+    if (name === wanted) exact.push(code);
+    else if (name.startsWith(wanted)) starts.push(code);
+  }
+  return [...exact, ...starts].slice(0, limit).map((code) => ({
+    code,
+    name: lookup[code].name,
+    level: lookup[code].type,
+    path: resolveAdminPath(lookup, code),
+  }));
 }
