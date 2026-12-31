@@ -70,7 +70,7 @@ import { AdminSelect } from 'rwanda-geo-map';
   lookup={adminLookup}
   maxDepth="sector"
   onChange={(code, level, path) =>
-    console.log(code, level, path) // "20309", "sector", "Southern / Nyaruguru / Ngoma"
+    console.log(code, level, path) // "2309", "sector", "South/Amajyepfo / Nyaruguru / Ngoma"
   }
 />
 ```
@@ -149,8 +149,8 @@ Flat lookup of all 17,439 admin units:
 
 ```js
 import lookup from 'rwanda-geo-map/data/admin-lookup';
-// lookup["203090601"] → { type: "village", name: "Agasaka", cell: "2030906", ... }
-// lookup["203"] → { type: "district", name: "Nyaruguru", province: "02" }
+// lookup["23090601"] → { type: "village", name: "Agasaka", cell: "230906", ... }
+// lookup["23"] → { type: "district", name: "Nyaruguru", province: "2" }
 ```
 
 ---
@@ -171,15 +171,15 @@ import {
 import lookup from 'rwanda-geo-map/data/admin-lookup';
 
 getProvinces(lookup);
-// [{ code: "01", name: "City of Kigali" }, ...]
+// [{ code: "5", name: "East/Iburasirazuba" }, ...]
 
-getDistricts(lookup, "02"); // filtered to Southern Province
-getSectors(lookup, "203");
-getCells(lookup, "20309");
-getVillages(lookup, "2030906");
+getDistricts(lookup, "2"); // filtered to Southern Province
+getSectors(lookup, "23");
+getCells(lookup, "2309");
+getVillages(lookup, "230906");
 
-resolveAdminPath(lookup, "203090601");
-// "Southern / Nyaruguru / Ngoma / Rubona / Agasaka"
+resolveAdminPath(lookup, "23090601");
+// "South/Amajyepfo / Nyaruguru / Ngoma / Rubona / Agasaka"
 ```
 
 ---
@@ -210,7 +210,7 @@ Province (5)
                     └── Village (14,815)
 ```
 
-Province codes: `01` (City of Kigali), `02` (Southern), `03` (Western), `04` (Northern), `05` (Eastern).
+Province codes: `1` (City of Kigali), `2` (Southern), `3` (Western), `4` (Northern), `5` (Eastern). A district code starts with its province's code, a sector code with its district's, and so on.
 
 ---
 
