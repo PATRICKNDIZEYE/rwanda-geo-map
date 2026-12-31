@@ -184,6 +184,19 @@ resolveAdminPath(lookup, "23090601");
 
 ---
 
+### Finding a place by name
+
+```ts
+import { searchAdmin } from 'rwanda-geo-map/data';
+
+searchAdmin(lookup, 'kabeza', { level: 'village', limit: 5 });
+// [{ code, name: "Kabeza", level: "village", path: "... / Kabeza" }, ...]
+```
+
+Exact names come first, then names that start with the text. Leave out `level` to search everything.
+
+---
+
 ## Regenerating GeoJSON from the original shapefile
 
 If you have your own copy of the RNRA village shapefile:
