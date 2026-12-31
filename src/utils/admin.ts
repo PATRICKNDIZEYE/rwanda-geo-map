@@ -40,33 +40,46 @@ export function parseAdminCsv(csvText: string): AdminRow[] {
   });
 }
 
+/** The value that appears most often. */
+function mostCommon(counts: Map<string, number>): string {
+  return [...counts].reduce((best, next) => (next[1] > best[1] ? next : best))[0];
+}
+
 /**
  * Build a flat lookup map from parsed admin rows.
+ *
+ * The source has a few villages filed under the wrong province. A district's
+ * province is therefore decided by most of its rows, and a province's name by
+ * most of its own, so that one bad row cannot rename a province.
  */
 export function buildAdminLookup(rows: AdminRow[]): AdminLookup {
+  const provincesOf = new Map<string, Map<string, number>>();
+  const namesOf = new Map<string, Map<string, number>>();
+  const count = (into: typeof namesOf, key: string, value: string) => {
+    if (!key || !value) return;
+    const counts = into.get(key) ?? new Map<string, number>();
+    counts.set(value, (counts.get(value) ?? 0) + 1);
+    into.set(key, counts);
+  };
+  for (const row of rows) {
+    count(provincesOf, row.district_code, row.province_code);
+    count(namesOf, row.province_code, row.province_name);
+  }
+
   const lookup: AdminLookup = {};
   for (const row of rows) {
-    if (row.province_code && !lookup[row.province_code]) {
-      lookup[row.province_code] = { type: 'province', name: row.province_name };
+    const { district_code: district, sector_code: sector, cell_code: cell, village_code: village } = row;
+    const provinces = provincesOf.get(district);
+    const province = provinces ? mostCommon(provinces) : row.province_code;
+    if (province && !lookup[province]) {
+      const names = namesOf.get(province);
+      lookup[province] = { type: 'province', name: names ? mostCommon(names) : row.province_name };
     }
-    if (row.district_code && !lookup[row.district_code]) {
-      lookup[row.district_code] = { type: 'district', name: row.district_name, province: row.province_code };
-    }
-    if (row.sector_code && !lookup[row.sector_code]) {
-      lookup[row.sector_code] = { type: 'sector', name: row.sector_name, district: row.district_code, province: row.province_code };
-    }
-    if (row.cell_code && !lookup[row.cell_code]) {
-      lookup[row.cell_code] = { type: 'cell', name: row.cell_name, sector: row.sector_code, district: row.district_code, province: row.province_code };
-    }
-    if (row.village_code && !lookup[row.village_code]) {
-      lookup[row.village_code] = {
-        type: 'village',
-        name: row.village_name,
-        cell: row.cell_code,
-        sector: row.sector_code,
-        district: row.district_code,
-        province: row.province_code,
-      };
+    if (district && !lookup[district]) lookup[district] = { type: 'district', name: row.district_name, province };
+    if (sector && !lookup[sector]) lookup[sector] = { type: 'sector', name: row.sector_name, district, province };
+    if (cell && !lookup[cell]) lookup[cell] = { type: 'cell', name: row.cell_name, sector, district, province };
+    if (village && !lookup[village]) {
+      lookup[village] = { type: 'village', name: row.village_name, cell, sector, district, province };
     }
   }
   return lookup;
