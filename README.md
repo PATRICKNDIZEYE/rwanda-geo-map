@@ -145,7 +145,7 @@ import villages from 'rwanda-geo-map/data/villages';
 > **Note**: villages.json is ~62 MB uncompressed. Dynamic import / lazy-load recommended.
 
 ### admin-lookup.json
-Flat lookup of all 17,439 admin units:
+Flat lookup of all 17,416 admin units:
 
 ```js
 import lookup from 'rwanda-geo-map/data/admin-lookup';
@@ -205,8 +205,8 @@ The script reprojects coordinates from `TM_Rwanda` (EPSG Transverse Mercator, ce
 ```
 Province (5)
   └── District (30)
-        └── Sector (416)
-              └── Cell (2148)
+        └── Sector (417)
+              └── Cell (2149)
                     └── Village (14,815)
 ```
 
