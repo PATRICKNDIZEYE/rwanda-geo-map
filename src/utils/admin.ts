@@ -141,13 +141,17 @@ export function getVillages(lookup: AdminLookup, cellCode?: string): AdminOption
  */
 export function resolveAdminPath(lookup: AdminLookup, code: string): string {
   const parts: string[] = [];
-  let current: AdminLookup[string] | undefined = lookup[code];
-  while (current) {
+  const seen = new Set<string>();
+  let currentCode: string | undefined = code;
+  while (currentCode && !seen.has(currentCode)) {
+    seen.add(currentCode);
+    const current: AdminLookup[string] | undefined = lookup[currentCode];
+    if (!current) break;
     parts.unshift(current.name);
-    if (current.type === 'village') { current = lookup[current.cell]; }
-    else if (current.type === 'cell') { current = lookup[current.sector]; }
-    else if (current.type === 'sector') { current = lookup[current.district]; }
-    else if (current.type === 'district') { current = lookup[current.province]; }
+    if (current.type === 'village') { currentCode = current.cell; }
+    else if (current.type === 'cell') { currentCode = current.sector; }
+    else if (current.type === 'sector') { currentCode = current.district; }
+    else if (current.type === 'district') { currentCode = current.province; }
     else { break; }
   }
   return parts.join(' / ');
@@ -168,6 +172,7 @@ export function searchAdmin(
   options: { level?: AdminLevel; limit?: number } = {},
 ): AdminMatch[] {
   const { level, limit = 20 } = options;
+  if (limit <= 0) return [];
   const plain = (value: string) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase();
   const wanted = plain(text);
   if (!wanted) return [];
@@ -179,6 +184,9 @@ export function searchAdmin(
     if (name === wanted) exact.push(code);
     else if (name.startsWith(wanted)) starts.push(code);
   }
+  const byName = (a: string, b: string) => lookup[a].name.localeCompare(lookup[b].name);
+  exact.sort(byName);
+  starts.sort(byName);
   return [...exact, ...starts].slice(0, limit).map((code) => ({
     code,
     name: lookup[code].name,
