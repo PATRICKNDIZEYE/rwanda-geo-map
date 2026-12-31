@@ -1,5 +1,26 @@
 import type { AdminLookup, AdminOption, AdminRow } from '../types.js';
 
+/** Split one CSV line, keeping commas that are inside quotes. */
+function splitCsvLine(line: string): string[] {
+  const cells: string[] = [];
+  let cell = '';
+  let quoted = false;
+  for (let i = 0; i < line.length; i++) {
+    const char = line[i];
+    if (char === '"') {
+      if (quoted && line[i + 1] === '"') {
+        cell += '"';
+        i++;
+      } else quoted = !quoted;
+    } else if (char === ',' && !quoted) {
+      cells.push(cell.trim());
+      cell = '';
+    } else cell += char;
+  }
+  cells.push(cell.trim());
+  return cells;
+}
+
 /**
  * Parse the admin CSV text (from Villages Data.csv or bundled string)
  * into an array of AdminRow objects.
@@ -8,12 +29,12 @@ export function parseAdminCsv(csvText: string): AdminRow[] {
   const lines = csvText.trim().split(/\r?\n/);
   if (lines.length < 2) return [];
 
-  const header = lines[0].replace(/"/g, '').split(',') as Array<keyof AdminRow>;
+  const header = splitCsvLine(lines[0]) as Array<keyof AdminRow>;
   return lines.slice(1).map((line) => {
-    const values = line.replace(/"/g, '').split(',');
+    const values = splitCsvLine(line);
     const row: Record<string, string> = {};
     header.forEach((key, i) => {
-      row[key] = values[i]?.trim() ?? '';
+      row[key] = values[i] ?? '';
     });
     return row as unknown as AdminRow;
   });
