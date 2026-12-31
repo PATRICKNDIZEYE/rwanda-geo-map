@@ -8,16 +8,16 @@ Rwanda GIS data — provinces → districts → sectors → cells → **14,815 v
 ## Install
 
 ```bash
-npm install rwanda-geo-map leaflet react-leaflet
-# or
-yarn add rwanda-geo-map leaflet react-leaflet
+npm install github:PATRICKNDIZEYE/rwanda-geo-map leaflet react-leaflet
 ```
 
-Don't use the map component? The data utilities have no extra dependencies:
+Only need the data and the lookup functions? Leave out the map libraries and import from `rwanda-geo-map/data`:
 
 ```bash
-npm install rwanda-geo-map
+npm install github:PATRICKNDIZEYE/rwanda-geo-map
 ```
+
+The download is large because it includes every village boundary.
 
 ---
 
