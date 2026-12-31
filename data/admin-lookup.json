@@ -5,7 +5,7 @@
   },
   "2": {
     "type": "province",
-    "name": "Kigali Town/Umujyi wa Kigali"
+    "name": "South/Amajyepfo"
   },
   "3": {
     "type": "province",
@@ -17,7 +17,7 @@
   },
   "5": {
     "type": "province",
-    "name": "West/Iburengerazuba"
+    "name": "East/Iburasirazuba"
   },
   "11": {
     "type": "district",
@@ -2897,7 +2897,7 @@
   },
   "110702": {
     "type": "cell",
-    "name": "Munanira Ii",
+    "name": "Munanira II",
     "sector": "1107",
     "district": "11",
     "province": "1"
@@ -2911,7 +2911,7 @@
   },
   "110704": {
     "type": "cell",
-    "name": "Nyakabanda Ii",
+    "name": "Nyakabanda II",
     "sector": "1107",
     "district": "11",
     "province": "1"
@@ -2942,7 +2942,7 @@
     "name": "Rugarama",
     "sector": "1108",
     "district": "11",
-    "province": "2"
+    "province": "1"
   },
   "110901": {
     "type": "cell",
@@ -2981,7 +2981,7 @@
   },
   "111002": {
     "type": "cell",
-    "name": "Kabuguru Ii",
+    "name": "Kabuguru II",
     "sector": "1110",
     "district": "11",
     "province": "1"
@@ -2995,7 +2995,7 @@
   },
   "111004": {
     "type": "cell",
-    "name": "Rwezamenyo Ii",
+    "name": "Rwezamenyo II",
     "sector": "1110",
     "district": "11",
     "province": "1"
@@ -3408,7 +3408,7 @@
   },
   "121304": {
     "type": "cell",
-    "name": "Rukiri Ii",
+    "name": "Rukiri II",
     "sector": "1213",
     "district": "12",
     "province": "1"
@@ -3436,7 +3436,7 @@
   },
   "121404": {
     "type": "cell",
-    "name": "Kabuga Ii",
+    "name": "Kabuga II",
     "sector": "1214",
     "district": "12",
     "province": "1"
@@ -15224,7 +15224,7 @@
   },
   "520908": {
     "type": "cell",
-    "name": "Rugarama Ii",
+    "name": "Rugarama II",
     "sector": "5209",
     "district": "52",
     "province": "5"
@@ -15315,7 +15315,7 @@
   },
   "521104": {
     "type": "cell",
-    "name": "Rukomo Ii",
+    "name": "Rukomo II",
     "sector": "5211",
     "district": "52",
     "province": "5"
@@ -18212,7 +18212,7 @@
   },
   "11020207": {
     "type": "village",
-    "name": "Rutagara Ii",
+    "name": "Rutagara II",
     "cell": "110202",
     "sector": "1102",
     "district": "11",
@@ -20088,7 +20088,7 @@
     "cell": "110804",
     "sector": "1108",
     "district": "11",
-    "province": "2"
+    "province": "1"
   },
   "11080402": {
     "type": "village",
@@ -22780,7 +22780,7 @@
   },
   "12100108": {
     "type": "village",
-    "name": "Kabuhunde Ii",
+    "name": "Kabuhunde II",
     "cell": "121001",
     "sector": "1210",
     "district": "12",
@@ -23732,7 +23732,7 @@
   },
   "12130205": {
     "type": "village",
-    "name": "Kangondo Ii",
+    "name": "Kangondo II",
     "cell": "121302",
     "sector": "1213",
     "district": "12",
@@ -23748,7 +23748,7 @@
   },
   "12130207": {
     "type": "village",
-    "name": "Kibiraro Ii",
+    "name": "Kibiraro II",
     "cell": "121302",
     "sector": "1213",
     "district": "12",
@@ -23836,7 +23836,7 @@
   },
   "12130404": {
     "type": "village",
-    "name": "Ruturusu Ii",
+    "name": "Ruturusu II",
     "cell": "121304",
     "sector": "1213",
     "district": "12",
@@ -24492,7 +24492,7 @@
   },
   "13010207": {
     "type": "village",
-    "name": "Rugando Ii",
+    "name": "Rugando II",
     "cell": "130102",
     "sector": "1301",
     "district": "13",
@@ -24660,7 +24660,7 @@
   },
   "13010505": {
     "type": "village",
-    "name": "Nunga Ii",
+    "name": "Nunga II",
     "cell": "130105",
     "sector": "1301",
     "district": "13",
@@ -25004,7 +25004,7 @@
   },
   "13030103": {
     "type": "village",
-    "name": "Kabuye Ii",
+    "name": "Kabuye II",
     "cell": "130301",
     "sector": "1303",
     "district": "13",
@@ -25020,7 +25020,7 @@
   },
   "13030105": {
     "type": "village",
-    "name": "Kagunga Ii",
+    "name": "Kagunga II",
     "cell": "130301",
     "sector": "1303",
     "district": "13",
@@ -25044,7 +25044,7 @@
   },
   "13030202": {
     "type": "village",
-    "name": "Kanserege Ii",
+    "name": "Kanserege II",
     "cell": "130302",
     "sector": "1303",
     "district": "13",
@@ -25052,7 +25052,7 @@
   },
   "13030203": {
     "type": "village",
-    "name": "Kanserege Iii",
+    "name": "Kanserege III",
     "cell": "130302",
     "sector": "1303",
     "district": "13",
@@ -25068,7 +25068,7 @@
   },
   "13030205": {
     "type": "village",
-    "name": "Marembo Ii",
+    "name": "Marembo II",
     "cell": "130302",
     "sector": "1303",
     "district": "13",
@@ -25076,7 +25076,7 @@
   },
   "13030206": {
     "type": "village",
-    "name": "Marembo Iii",
+    "name": "Marembo III",
     "cell": "130302",
     "sector": "1303",
     "district": "13",
@@ -25092,7 +25092,7 @@
   },
   "13030302": {
     "type": "village",
-    "name": "Kigugu Ii",
+    "name": "Kigugu II",
     "cell": "130303",
     "sector": "1303",
     "district": "13",
@@ -25100,7 +25100,7 @@
   },
   "13030303": {
     "type": "village",
-    "name": "Kigugu Iii",
+    "name": "Kigugu III",
     "cell": "130303",
     "sector": "1303",
     "district": "13",
@@ -25124,7 +25124,7 @@
   },
   "13030306": {
     "type": "village",
-    "name": "Ruganwa Ii",
+    "name": "Ruganwa II",
     "cell": "130303",
     "sector": "1303",
     "district": "13",
@@ -25132,7 +25132,7 @@
   },
   "13030307": {
     "type": "village",
-    "name": "Ruganwa Iii",
+    "name": "Ruganwa III",
     "cell": "130303",
     "sector": "1303",
     "district": "13",
@@ -25284,7 +25284,7 @@
   },
   "13050104": {
     "type": "village",
-    "name": "Bamporeze Ii",
+    "name": "Bamporeze II",
     "cell": "130501",
     "sector": "1305",
     "district": "13",
@@ -25380,7 +25380,7 @@
   },
   "13050205": {
     "type": "village",
-    "name": "Giporoso Ii",
+    "name": "Giporoso II",
     "cell": "130502",
     "sector": "1305",
     "district": "13",
@@ -29140,7 +29140,7 @@
   },
   "21060504": {
     "type": "village",
-    "name": "Kagwa  A",
+    "name": "Kagwa A",
     "cell": "210605",
     "sector": "2106",
     "district": "21",
@@ -29148,7 +29148,7 @@
   },
   "21060505": {
     "type": "village",
-    "name": "Karambi  A",
+    "name": "Karambi A",
     "cell": "210605",
     "sector": "2106",
     "district": "21",
@@ -30356,7 +30356,7 @@
   },
   "21100604": {
     "type": "village",
-    "name": "Rugarama  A",
+    "name": "Rugarama A",
     "cell": "211006",
     "sector": "2110",
     "district": "21",
@@ -32668,7 +32668,7 @@
   },
   "22070508": {
     "type": "village",
-    "name": "Kanto Ii",
+    "name": "Kanto II",
     "cell": "220705",
     "sector": "2207",
     "district": "22",
@@ -32700,7 +32700,7 @@
   },
   "22070512": {
     "type": "village",
-    "name": "Nyamiheto  I",
+    "name": "Nyamiheto I",
     "cell": "220705",
     "sector": "2207",
     "district": "22",
@@ -32708,7 +32708,7 @@
   },
   "22070513": {
     "type": "village",
-    "name": "Nyamiheto  Ii",
+    "name": "Nyamiheto II",
     "cell": "220705",
     "sector": "2207",
     "district": "22",
@@ -33924,7 +33924,7 @@
   },
   "22110504": {
     "type": "village",
-    "name": "Nkinda Ii",
+    "name": "Nkinda II",
     "cell": "221105",
     "sector": "2211",
     "district": "22",
@@ -33980,7 +33980,7 @@
   },
   "22120105": {
     "type": "village",
-    "name": "Impinga Ii",
+    "name": "Impinga II",
     "cell": "221201",
     "sector": "2212",
     "district": "22",
@@ -39780,7 +39780,7 @@
   },
   "24090401": {
     "type": "village",
-    "name": "Ngoma  V",
+    "name": "Ngoma V",
     "cell": "240904",
     "sector": "2409",
     "district": "24",
@@ -43716,7 +43716,7 @@
   },
   "25110203": {
     "type": "village",
-    "name": "Kirenzi Ii",
+    "name": "Kirenzi II",
     "cell": "251102",
     "sector": "2511",
     "district": "25",
@@ -43820,7 +43820,7 @@
   },
   "25110404": {
     "type": "village",
-    "name": "Rugarama Ii",
+    "name": "Rugarama II",
     "cell": "251104",
     "sector": "2511",
     "district": "25",
@@ -48868,7 +48868,7 @@
   },
   "26090107": {
     "type": "village",
-    "name": "Muhororo Ii",
+    "name": "Muhororo II",
     "cell": "260901",
     "sector": "2609",
     "district": "26",
@@ -49444,7 +49444,7 @@
   },
   "26090603": {
     "type": "village",
-    "name": "Butare Ii",
+    "name": "Butare II",
     "cell": "260906",
     "sector": "2609",
     "district": "26",
@@ -49532,7 +49532,7 @@
   },
   "26090614": {
     "type": "village",
-    "name": "Mujyejuru Ii",
+    "name": "Mujyejuru II",
     "cell": "260906",
     "sector": "2609",
     "district": "26",
@@ -49604,7 +49604,7 @@
   },
   "26090623": {
     "type": "village",
-    "name": "Nyarusange Ii",
+    "name": "Nyarusange II",
     "cell": "260906",
     "sector": "2609",
     "district": "26",
@@ -49780,7 +49780,7 @@
   },
   "26090804": {
     "type": "village",
-    "name": "Nyamugari Ii",
+    "name": "Nyamugari II",
     "cell": "260908",
     "sector": "2609",
     "district": "26",
@@ -49804,7 +49804,7 @@
   },
   "26090807": {
     "type": "village",
-    "name": "Ruduha Ii",
+    "name": "Ruduha II",
     "cell": "260908",
     "sector": "2609",
     "district": "26",
@@ -51500,7 +51500,7 @@
   },
   "27080106": {
     "type": "village",
-    "name": "Nyarucyamu Ii",
+    "name": "Nyarucyamu II",
     "cell": "270801",
     "sector": "2708",
     "district": "27",
@@ -51508,7 +51508,7 @@
   },
   "27080107": {
     "type": "village",
-    "name": "Nyarucyamu Iii",
+    "name": "Nyarucyamu III",
     "cell": "270801",
     "sector": "2708",
     "district": "27",
@@ -66836,7 +66836,7 @@
   },
   "33110504": {
     "type": "village",
-    "name": "Kabere Ii",
+    "name": "Kabere II",
     "cell": "331105",
     "sector": "3311",
     "district": "33",
@@ -67116,7 +67116,7 @@
   },
   "33120402": {
     "type": "village",
-    "name": "Gatebe Ii",
+    "name": "Gatebe II",
     "cell": "331204",
     "sector": "3312",
     "district": "33",
@@ -67132,7 +67132,7 @@
   },
   "33120404": {
     "type": "village",
-    "name": "Gitebe Ii",
+    "name": "Gitebe II",
     "cell": "331204",
     "sector": "3312",
     "district": "33",
@@ -70788,7 +70788,7 @@
   },
   "34110605": {
     "type": "village",
-    "name": "Kamenyo Ii",
+    "name": "Kamenyo II",
     "cell": "341106",
     "sector": "3411",
     "district": "34",
@@ -70844,7 +70844,7 @@
   },
   "34110612": {
     "type": "village",
-    "name": "Rubona Ii",
+    "name": "Rubona II",
     "cell": "341106",
     "sector": "3411",
     "district": "34",
@@ -72872,7 +72872,7 @@
     "cell": "350801",
     "sector": "3508",
     "district": "35",
-    "province": "5"
+    "province": "3"
   },
   "35080104": {
     "type": "village",
@@ -76028,7 +76028,7 @@
   },
   "36060405": {
     "type": "village",
-    "name": "Rubenga Ii",
+    "name": "Rubenga II",
     "cell": "360604",
     "sector": "3606",
     "district": "36",
@@ -79756,7 +79756,7 @@
   },
   "37020310": {
     "type": "village",
-    "name": "Ruhinga Ii",
+    "name": "Ruhinga II",
     "cell": "370203",
     "sector": "3702",
     "district": "37",
@@ -84084,7 +84084,7 @@
   },
   "41010207": {
     "type": "village",
-    "name": "Mugenda Ii",
+    "name": "Mugenda II",
     "cell": "410102",
     "sector": "4101",
     "district": "41",
@@ -94268,7 +94268,7 @@
   },
   "43070503": {
     "type": "village",
-    "name": "Butorwa Ii",
+    "name": "Butorwa II",
     "cell": "430705",
     "sector": "4307",
     "district": "43",
@@ -99092,7 +99092,7 @@
   },
   "44100407": {
     "type": "village",
-    "name": "Nyabizi Ii",
+    "name": "Nyabizi II",
     "cell": "441004",
     "sector": "4410",
     "district": "44",
@@ -99100,7 +99100,7 @@
   },
   "44100408": {
     "type": "village",
-    "name": "Nyabizi Iii",
+    "name": "Nyabizi III",
     "cell": "441004",
     "sector": "4410",
     "district": "44",
@@ -100556,7 +100556,7 @@
   },
   "44160302": {
     "type": "village",
-    "name": "Bisayu Ii",
+    "name": "Bisayu II",
     "cell": "441603",
     "sector": "4416",
     "district": "44",
@@ -100628,7 +100628,7 @@
   },
   "44160311": {
     "type": "village",
-    "name": "Ruhurura Ii",
+    "name": "Ruhurura II",
     "cell": "441603",
     "sector": "4416",
     "district": "44",
@@ -101388,7 +101388,7 @@
   },
   "45030205": {
     "type": "village",
-    "name": "Kinihira Ii",
+    "name": "Kinihira II",
     "cell": "450302",
     "sector": "4503",
     "district": "45",
@@ -108772,7 +108772,7 @@
   },
   "51110307": {
     "type": "village",
-    "name": "Munini Ii",
+    "name": "Munini II",
     "cell": "511103",
     "sector": "5111",
     "district": "51",
@@ -109420,7 +109420,7 @@
   },
   "51140104": {
     "type": "village",
-    "name": "Kabayange Ii",
+    "name": "Kabayange II",
     "cell": "511401",
     "sector": "5114",
     "district": "51",
@@ -110228,7 +110228,7 @@
   },
   "52020403": {
     "type": "village",
-    "name": "Gikundamvura Ii",
+    "name": "Gikundamvura II",
     "cell": "520204",
     "sector": "5202",
     "district": "52",
@@ -110700,7 +110700,7 @@
   },
   "52030505": {
     "type": "village",
-    "name": "Musenyi Ii",
+    "name": "Musenyi II",
     "cell": "520305",
     "sector": "5203",
     "district": "52",
@@ -110788,7 +110788,7 @@
   },
   "52030802": {
     "type": "village",
-    "name": "Kayange Ii",
+    "name": "Kayange II",
     "cell": "520308",
     "sector": "5203",
     "district": "52",
@@ -110804,7 +110804,7 @@
   },
   "52030804": {
     "type": "village",
-    "name": "Nkoma Ii",
+    "name": "Nkoma II",
     "cell": "520308",
     "sector": "5203",
     "district": "52",
@@ -110820,7 +110820,7 @@
   },
   "52030806": {
     "type": "village",
-    "name": "Nyamirama Ii",
+    "name": "Nyamirama II",
     "cell": "520308",
     "sector": "5203",
     "district": "52",
@@ -111020,7 +111020,7 @@
   },
   "52040202": {
     "type": "village",
-    "name": "Kaduha Ii",
+    "name": "Kaduha II",
     "cell": "520402",
     "sector": "5204",
     "district": "52",
@@ -111212,7 +111212,7 @@
   },
   "52040606": {
     "type": "village",
-    "name": "Nyakigando Ii",
+    "name": "Nyakigando II",
     "cell": "520406",
     "sector": "5204",
     "district": "52",
@@ -111900,7 +111900,7 @@
   },
   "52060202": {
     "type": "village",
-    "name": "Byimana Ii",
+    "name": "Byimana II",
     "cell": "520602",
     "sector": "5206",
     "district": "52",
@@ -111908,7 +111908,7 @@
   },
   "52060203": {
     "type": "village",
-    "name": "Byimana Iii",
+    "name": "Byimana III",
     "cell": "520602",
     "sector": "5206",
     "district": "52",
@@ -111924,7 +111924,7 @@
   },
   "52060205": {
     "type": "village",
-    "name": "Kabuga Ii",
+    "name": "Kabuga II",
     "cell": "520602",
     "sector": "5206",
     "district": "52",
@@ -112076,7 +112076,7 @@
   },
   "52060602": {
     "type": "village",
-    "name": "Umudugudu Wa Ii",
+    "name": "Umudugudu Wa II",
     "cell": "520606",
     "sector": "5206",
     "district": "52",
@@ -112084,7 +112084,7 @@
   },
   "52060603": {
     "type": "village",
-    "name": "Umudugudu Wa Iii",
+    "name": "Umudugudu Wa III",
     "cell": "520606",
     "sector": "5206",
     "district": "52",
@@ -112092,7 +112092,7 @@
   },
   "52060604": {
     "type": "village",
-    "name": "Umudugudu Wa Iv",
+    "name": "Umudugudu Wa IV",
     "cell": "520606",
     "sector": "5206",
     "district": "52",
@@ -112108,7 +112108,7 @@
   },
   "52060606": {
     "type": "village",
-    "name": "Umudugudu Wa Vi",
+    "name": "Umudugudu Wa VI",
     "cell": "520606",
     "sector": "5206",
     "district": "52",
@@ -112116,7 +112116,7 @@
   },
   "52060607": {
     "type": "village",
-    "name": "Umudugudu Wa Vii",
+    "name": "Umudugudu Wa VII",
     "cell": "520606",
     "sector": "5206",
     "district": "52",
@@ -112132,7 +112132,7 @@
   },
   "52060702": {
     "type": "village",
-    "name": "Nyabwishongwezi Ii",
+    "name": "Nyabwishongwezi II",
     "cell": "520607",
     "sector": "5206",
     "district": "52",
@@ -112140,7 +112140,7 @@
   },
   "52060703": {
     "type": "village",
-    "name": "Nyabwishongwezi Iii",
+    "name": "Nyabwishongwezi III",
     "cell": "520607",
     "sector": "5206",
     "district": "52",
@@ -112156,7 +112156,7 @@
   },
   "52060802": {
     "type": "village",
-    "name": "Kagezi Ii",
+    "name": "Kagezi II",
     "cell": "520608",
     "sector": "5206",
     "district": "52",
@@ -112172,7 +112172,7 @@
   },
   "52060804": {
     "type": "village",
-    "name": "Mitayayo Ii",
+    "name": "Mitayayo II",
     "cell": "520608",
     "sector": "5206",
     "district": "52",
@@ -112532,7 +112532,7 @@
   },
   "52080202": {
     "type": "village",
-    "name": "Gatete Ii",
+    "name": "Gatete II",
     "cell": "520802",
     "sector": "5208",
     "district": "52",
@@ -112620,7 +112620,7 @@
   },
   "52080307": {
     "type": "village",
-    "name": "Kabongoya Ii",
+    "name": "Kabongoya II",
     "cell": "520803",
     "sector": "5208",
     "district": "52",
@@ -113124,7 +113124,7 @@
   },
   "52100205": {
     "type": "village",
-    "name": "Ruhuha Ii",
+    "name": "Ruhuha II",
     "cell": "521002",
     "sector": "5210",
     "district": "52",
@@ -113196,7 +113196,7 @@
   },
   "52100403": {
     "type": "village",
-    "name": "Kiboga Ii",
+    "name": "Kiboga II",
     "cell": "521004",
     "sector": "5210",
     "district": "52",
@@ -113284,7 +113284,7 @@
   },
   "52100702": {
     "type": "village",
-    "name": "Mirama Ii",
+    "name": "Mirama II",
     "cell": "521007",
     "sector": "5210",
     "district": "52",
@@ -113300,7 +113300,7 @@
   },
   "52100704": {
     "type": "village",
-    "name": "Nyagatare Ii",
+    "name": "Nyagatare II",
     "cell": "521007",
     "sector": "5210",
     "district": "52",
@@ -113308,7 +113308,7 @@
   },
   "52100705": {
     "type": "village",
-    "name": "Nyagatare Iii",
+    "name": "Nyagatare III",
     "cell": "521007",
     "sector": "5210",
     "district": "52",
@@ -113820,7 +113820,7 @@
   },
   "52120102": {
     "type": "village",
-    "name": "Cyenjonjo Ii",
+    "name": "Cyenjonjo II",
     "cell": "521201",
     "sector": "5212",
     "district": "52",
@@ -114052,7 +114052,7 @@
   },
   "52130103": {
     "type": "village",
-    "name": "Gacundezi Ii",
+    "name": "Gacundezi II",
     "cell": "521301",
     "sector": "5213",
     "district": "52",
@@ -114068,7 +114068,7 @@
   },
   "52130105": {
     "type": "village",
-    "name": "Rukundo Ii",
+    "name": "Rukundo II",
     "cell": "521301",
     "sector": "5213",
     "district": "52",
@@ -114076,7 +114076,7 @@
   },
   "52130106": {
     "type": "village",
-    "name": "Rukundo Iii",
+    "name": "Rukundo III",
     "cell": "521301",
     "sector": "5213",
     "district": "52",
@@ -114132,7 +114132,7 @@
   },
   "52130207": {
     "type": "village",
-    "name": "Rukiri Ii",
+    "name": "Rukiri II",
     "cell": "521302",
     "sector": "5213",
     "district": "52",
@@ -114148,7 +114148,7 @@
   },
   "52130302": {
     "type": "village",
-    "name": "Gatebe Ii",
+    "name": "Gatebe II",
     "cell": "521303",
     "sector": "5213",
     "district": "52",
@@ -114228,7 +114228,7 @@
   },
   "52130503": {
     "type": "village",
-    "name": "Nyakagando Ii",
+    "name": "Nyakagando II",
     "cell": "521305",
     "sector": "5213",
     "district": "52",
@@ -114244,7 +114244,7 @@
   },
   "52130505": {
     "type": "village",
-    "name": "Nyarupfubire Ii",
+    "name": "Nyarupfubire II",
     "cell": "521305",
     "sector": "5213",
     "district": "52",
@@ -114260,7 +114260,7 @@
   },
   "52130507": {
     "type": "village",
-    "name": "Rwimiyaga Ii",
+    "name": "Rwimiyaga II",
     "cell": "521305",
     "sector": "5213",
     "district": "52",
@@ -114324,7 +114324,7 @@
   },
   "52130704": {
     "type": "village",
-    "name": "Gakagati Ii",
+    "name": "Gakagati II",
     "cell": "521307",
     "sector": "5213",
     "district": "52",
@@ -114836,7 +114836,7 @@
   },
   "53010402": {
     "type": "village",
-    "name": "Gahara Ii",
+    "name": "Gahara II",
     "cell": "530104",
     "sector": "5301",
     "district": "53",
@@ -115844,7 +115844,7 @@
   },
   "53040602": {
     "type": "village",
-    "name": "Kibondo Ii",
+    "name": "Kibondo II",
     "cell": "530406",
     "sector": "5304",
     "district": "53",
@@ -117212,7 +117212,7 @@
   },
   "53080502": {
     "type": "village",
-    "name": "Cyoga Ii",
+    "name": "Cyoga II",
     "cell": "530805",
     "sector": "5308",
     "district": "53",
@@ -118196,7 +118196,7 @@
   },
   "53110305": {
     "type": "village",
-    "name": "Mpangare Ii",
+    "name": "Mpangare II",
     "cell": "531103",
     "sector": "5311",
     "district": "53",
@@ -118476,7 +118476,7 @@
   },
   "53120104": {
     "type": "village",
-    "name": "Akagarama Ii",
+    "name": "Akagarama II",
     "cell": "531201",
     "sector": "5312",
     "district": "53",
@@ -118844,7 +118844,7 @@
   },
   "53130203": {
     "type": "village",
-    "name": "Gashenyi Ii",
+    "name": "Gashenyi II",
     "cell": "531302",
     "sector": "5313",
     "district": "53",
@@ -118868,7 +118868,7 @@
   },
   "53130206": {
     "type": "village",
-    "name": "Ntende Ii",
+    "name": "Ntende II",
     "cell": "531302",
     "sector": "5313",
     "district": "53",
@@ -119044,7 +119044,7 @@
   },
   "53130405": {
     "type": "village",
-    "name": "Gitsimba Ii",
+    "name": "Gitsimba II",
     "cell": "531304",
     "sector": "5313",
     "district": "53",
@@ -119500,7 +119500,7 @@
   },
   "53140408": {
     "type": "village",
-    "name": "Ndama Ii",
+    "name": "Ndama II",
     "cell": "531404",
     "sector": "5314",
     "district": "53",
@@ -119532,7 +119532,7 @@
   },
   "53140412": {
     "type": "village",
-    "name": "Rwikiniro Ii",
+    "name": "Rwikiniro II",
     "cell": "531404",
     "sector": "5314",
     "district": "53",
@@ -120024,7 +120024,7 @@
     "cell": "540203",
     "sector": "5402",
     "district": "54",
-    "province": "1"
+    "province": "5"
   },
   "54020309": {
     "type": "village",
@@ -120212,7 +120212,7 @@
   },
   "54030106": {
     "type": "village",
-    "name": "Nkuba Ii",
+    "name": "Nkuba II",
     "cell": "540301",
     "sector": "5403",
     "district": "54",
@@ -120412,7 +120412,7 @@
   },
   "54030311": {
     "type": "village",
-    "name": "Nyabikenke Ii",
+    "name": "Nyabikenke II",
     "cell": "540303",
     "sector": "5403",
     "district": "54",
@@ -120732,7 +120732,7 @@
   },
   "54040504": {
     "type": "village",
-    "name": "Karambo Ii",
+    "name": "Karambo II",
     "cell": "540405",
     "sector": "5404",
     "district": "54",
@@ -121108,7 +121108,7 @@
   },
   "54060209": {
     "type": "village",
-    "name": "Ngumeri Ii",
+    "name": "Ngumeri II",
     "cell": "540602",
     "sector": "5406",
     "district": "54",
@@ -121180,7 +121180,7 @@
   },
   "54060218": {
     "type": "village",
-    "name": "Rwinsheke Ii",
+    "name": "Rwinsheke II",
     "cell": "540602",
     "sector": "5406",
     "district": "54",
@@ -121316,7 +121316,7 @@
   },
   "54060411": {
     "type": "village",
-    "name": "Ryakirenzi Ii",
+    "name": "Ryakirenzi II",
     "cell": "540604",
     "sector": "5406",
     "district": "54",
@@ -121900,7 +121900,7 @@
   },
   "54090305": {
     "type": "village",
-    "name": "Kabuya Ii",
+    "name": "Kabuya II",
     "cell": "540903",
     "sector": "5409",
     "district": "54",
@@ -122020,7 +122020,7 @@
   },
   "54100102": {
     "type": "village",
-    "name": "Butimba Ii",
+    "name": "Butimba II",
     "cell": "541001",
     "sector": "5410",
     "district": "54",
@@ -122132,7 +122132,7 @@
   },
   "54100208": {
     "type": "village",
-    "name": "Karambo Ii",
+    "name": "Karambo II",
     "cell": "541002",
     "sector": "5410",
     "district": "54",
@@ -122156,7 +122156,7 @@
   },
   "54100211": {
     "type": "village",
-    "name": "Kinunga Ii",
+    "name": "Kinunga II",
     "cell": "541002",
     "sector": "5410",
     "district": "54",
@@ -122228,7 +122228,7 @@
   },
   "54100302": {
     "type": "village",
-    "name": "Akabare Ii",
+    "name": "Akabare II",
     "cell": "541003",
     "sector": "5410",
     "district": "54",
@@ -122244,7 +122244,7 @@
   },
   "54100304": {
     "type": "village",
-    "name": "Karagari Ii",
+    "name": "Karagari II",
     "cell": "541003",
     "sector": "5410",
     "district": "54",
@@ -122260,7 +122260,7 @@
   },
   "54100306": {
     "type": "village",
-    "name": "Kigwene Ii",
+    "name": "Kigwene II",
     "cell": "541003",
     "sector": "5410",
     "district": "54",
@@ -122276,7 +122276,7 @@
   },
   "54100308": {
     "type": "village",
-    "name": "Kinunga Ii",
+    "name": "Kinunga II",
     "cell": "541003",
     "sector": "5410",
     "district": "54",
@@ -122292,7 +122292,7 @@
   },
   "54100310": {
     "type": "village",
-    "name": "Mirambi Ii",
+    "name": "Mirambi II",
     "cell": "541003",
     "sector": "5410",
     "district": "54",
@@ -122300,7 +122300,7 @@
   },
   "54100311": {
     "type": "village",
-    "name": "Mirambi Iii",
+    "name": "Mirambi III",
     "cell": "541003",
     "sector": "5410",
     "district": "54",
@@ -122316,7 +122316,7 @@
   },
   "54100313": {
     "type": "village",
-    "name": "Nyarutunga Ii",
+    "name": "Nyarutunga II",
     "cell": "541003",
     "sector": "5410",
     "district": "54",
@@ -122652,7 +122652,7 @@
   },
   "54120205": {
     "type": "village",
-    "name": "Mbarara Ii",
+    "name": "Mbarara II",
     "cell": "541202",
     "sector": "5412",
     "district": "54",
@@ -122756,7 +122756,7 @@
   },
   "54120312": {
     "type": "village",
-    "name": "Nyarwashama Ii",
+    "name": "Nyarwashama II",
     "cell": "541203",
     "sector": "5412",
     "district": "54",
@@ -122860,7 +122860,7 @@
   },
   "54120409": {
     "type": "village",
-    "name": "Nkondo Ii",
+    "name": "Nkondo II",
     "cell": "541204",
     "sector": "5412",
     "district": "54",
@@ -122924,7 +122924,7 @@
   },
   "55010103": {
     "type": "village",
-    "name": "Cyasusa Ii",
+    "name": "Cyasusa II",
     "cell": "550101",
     "sector": "5501",
     "district": "55",
@@ -122956,7 +122956,7 @@
   },
   "55010107": {
     "type": "village",
-    "name": "Kijumbura Ii",
+    "name": "Kijumbura II",
     "cell": "550101",
     "sector": "5501",
     "district": "55",
@@ -122964,7 +122964,7 @@
   },
   "55010108": {
     "type": "village",
-    "name": "Kijumbura Iii",
+    "name": "Kijumbura III",
     "cell": "550101",
     "sector": "5501",
     "district": "55",
@@ -123028,7 +123028,7 @@
   },
   "55010116": {
     "type": "village",
-    "name": "Umubano Ii",
+    "name": "Umubano II",
     "cell": "550101",
     "sector": "5501",
     "district": "55",
@@ -123172,7 +123172,7 @@
   },
   "55010306": {
     "type": "village",
-    "name": "Murama Ii",
+    "name": "Murama II",
     "cell": "550103",
     "sector": "5501",
     "district": "55",
@@ -123244,7 +123244,7 @@
   },
   "55010402": {
     "type": "village",
-    "name": "Cyabihama Ii",
+    "name": "Cyabihama II",
     "cell": "550104",
     "sector": "5501",
     "district": "55",
@@ -123380,7 +123380,7 @@
   },
   "55010503": {
     "type": "village",
-    "name": "Muguruka Ii",
+    "name": "Muguruka II",
     "cell": "550105",
     "sector": "5501",
     "district": "55",
@@ -123468,7 +123468,7 @@
   },
   "55010605": {
     "type": "village",
-    "name": "Kinyonzo Ii",
+    "name": "Kinyonzo II",
     "cell": "550106",
     "sector": "5501",
     "district": "55",
@@ -123524,7 +123524,7 @@
   },
   "55010612": {
     "type": "village",
-    "name": "Rwamaranga Ii",
+    "name": "Rwamaranga II",
     "cell": "550106",
     "sector": "5501",
     "district": "55",
@@ -123612,7 +123612,7 @@
   },
   "55020202": {
     "type": "village",
-    "name": "Cyunuzi Ii",
+    "name": "Cyunuzi II",
     "cell": "550202",
     "sector": "5502",
     "district": "55",
@@ -123772,7 +123772,7 @@
   },
   "55020502": {
     "type": "village",
-    "name": "Bitoma Ii",
+    "name": "Bitoma II",
     "cell": "550205",
     "sector": "5502",
     "district": "55",
@@ -123812,7 +123812,7 @@
   },
   "55020507": {
     "type": "village",
-    "name": "Ururembo Ii",
+    "name": "Ururembo II",
     "cell": "550205",
     "sector": "5502",
     "district": "55",
@@ -123924,7 +123924,7 @@
   },
   "55030104": {
     "type": "village",
-    "name": "Kabimba Ii",
+    "name": "Kabimba II",
     "cell": "550301",
     "sector": "5503",
     "district": "55",
@@ -123964,7 +123964,7 @@
   },
   "55030109": {
     "type": "village",
-    "name": "Nyamirambo Ii",
+    "name": "Nyamirambo II",
     "cell": "550301",
     "sector": "5503",
     "district": "55",
@@ -124076,7 +124076,7 @@
   },
   "55030302": {
     "type": "village",
-    "name": "Bweranka Ii",
+    "name": "Bweranka II",
     "cell": "550303",
     "sector": "5503",
     "district": "55",
@@ -124132,7 +124132,7 @@
   },
   "55030309": {
     "type": "village",
-    "name": "Karenge Ii",
+    "name": "Karenge II",
     "cell": "550303",
     "sector": "5503",
     "district": "55",
@@ -124564,7 +124564,7 @@
   },
   "55040306": {
     "type": "village",
-    "name": "Nyakarambi Ii",
+    "name": "Nyakarambi II",
     "cell": "550403",
     "sector": "5504",
     "district": "55",
@@ -124604,7 +124604,7 @@
   },
   "55040311": {
     "type": "village",
-    "name": "Rwagasare Ii",
+    "name": "Rwagasare II",
     "cell": "550403",
     "sector": "5504",
     "district": "55",
@@ -124668,7 +124668,7 @@
   },
   "55040404": {
     "type": "village",
-    "name": "Mugisenyi Ii",
+    "name": "Mugisenyi II",
     "cell": "550404",
     "sector": "5504",
     "district": "55",
@@ -124700,7 +124700,7 @@
   },
   "55040408": {
     "type": "village",
-    "name": "Rwanteru Ii",
+    "name": "Rwanteru II",
     "cell": "550404",
     "sector": "5504",
     "district": "55",
@@ -125516,7 +125516,7 @@
   },
   "55070302": {
     "type": "village",
-    "name": "Kabuye Ii",
+    "name": "Kabuye II",
     "cell": "550703",
     "sector": "5507",
     "district": "55",
@@ -125548,7 +125548,7 @@
   },
   "55070306": {
     "type": "village",
-    "name": "Rurambi Ii",
+    "name": "Rurambi II",
     "cell": "550703",
     "sector": "5507",
     "district": "55",
@@ -125596,7 +125596,7 @@
   },
   "55070406": {
     "type": "village",
-    "name": "Ngugu Ii",
+    "name": "Ngugu II",
     "cell": "550704",
     "sector": "5507",
     "district": "55",
@@ -125620,7 +125620,7 @@
   },
   "55070503": {
     "type": "village",
-    "name": "Busasamana Ii",
+    "name": "Busasamana II",
     "cell": "550705",
     "sector": "5507",
     "district": "55",
@@ -125652,7 +125652,7 @@
   },
   "55070507": {
     "type": "village",
-    "name": "Nyabubare Ii",
+    "name": "Nyabubare II",
     "cell": "550705",
     "sector": "5507",
     "district": "55",
@@ -125668,7 +125668,7 @@
   },
   "55070509": {
     "type": "village",
-    "name": "Nyawera Ii",
+    "name": "Nyawera II",
     "cell": "550705",
     "sector": "5507",
     "district": "55",
@@ -125860,7 +125860,7 @@
   },
   "55080105": {
     "type": "village",
-    "name": "Nyakariba Ii",
+    "name": "Nyakariba II",
     "cell": "550801",
     "sector": "5508",
     "district": "55",
@@ -125948,7 +125948,7 @@
   },
   "55080208": {
     "type": "village",
-    "name": "Rubuye Ii",
+    "name": "Rubuye II",
     "cell": "550802",
     "sector": "5508",
     "district": "55",
@@ -126044,7 +126044,7 @@
   },
   "55080402": {
     "type": "village",
-    "name": "Gatwe Ii",
+    "name": "Gatwe II",
     "cell": "550804",
     "sector": "5508",
     "district": "55",
@@ -126060,7 +126060,7 @@
   },
   "55080404": {
     "type": "village",
-    "name": "Kanyinya Ii",
+    "name": "Kanyinya II",
     "cell": "550804",
     "sector": "5508",
     "district": "55",
@@ -126100,7 +126100,7 @@
   },
   "55080502": {
     "type": "village",
-    "name": "Gacuba Ii",
+    "name": "Gacuba II",
     "cell": "550805",
     "sector": "5508",
     "district": "55",
@@ -126148,7 +126148,7 @@
   },
   "55080508": {
     "type": "village",
-    "name": "Nganda Ville Ii",
+    "name": "Nganda Ville II",
     "cell": "550805",
     "sector": "5508",
     "district": "55",
@@ -126740,7 +126740,7 @@
   },
   "55100202": {
     "type": "village",
-    "name": "Kagese Ii",
+    "name": "Kagese II",
     "cell": "551002",
     "sector": "5510",
     "district": "55",
@@ -126804,7 +126804,7 @@
   },
   "55100303": {
     "type": "village",
-    "name": "Karenge Ii",
+    "name": "Karenge II",
     "cell": "551003",
     "sector": "5510",
     "district": "55",
@@ -126868,7 +126868,7 @@
   },
   "55100402": {
     "type": "village",
-    "name": "Kabigembe Ii",
+    "name": "Kabigembe II",
     "cell": "551004",
     "sector": "5510",
     "district": "55",
@@ -126924,7 +126924,7 @@
   },
   "55100409": {
     "type": "village",
-    "name": "Rwandarushya Ii",
+    "name": "Rwandarushya II",
     "cell": "551004",
     "sector": "5510",
     "district": "55",
@@ -127580,7 +127580,7 @@
   },
   "55120103": {
     "type": "village",
-    "name": "Kaziba Ii",
+    "name": "Kaziba II",
     "cell": "551201",
     "sector": "5512",
     "district": "55",
@@ -127596,7 +127596,7 @@
   },
   "55120105": {
     "type": "village",
-    "name": "Nyacyonga Ii",
+    "name": "Nyacyonga II",
     "cell": "551201",
     "sector": "5512",
     "district": "55",
@@ -127620,7 +127620,7 @@
   },
   "55120108": {
     "type": "village",
-    "name": "Rurenge Ii",
+    "name": "Rurenge II",
     "cell": "551201",
     "sector": "5512",
     "district": "55",
@@ -127644,7 +127644,7 @@
   },
   "55120203": {
     "type": "village",
-    "name": "Kazizi Ii",
+    "name": "Kazizi II",
     "cell": "551202",
     "sector": "5512",
     "district": "55",
@@ -127764,7 +127764,7 @@
   },
   "55120308": {
     "type": "village",
-    "name": "Nyarubuye Ii",
+    "name": "Nyarubuye II",
     "cell": "551203",
     "sector": "5512",
     "district": "55",
@@ -127852,7 +127852,7 @@
   },
   "56010107": {
     "type": "village",
-    "name": "Ruyema Ii",
+    "name": "Ruyema II",
     "cell": "560101",
     "sector": "5601",
     "district": "56",
@@ -128468,7 +128468,7 @@
   },
   "56030302": {
     "type": "village",
-    "name": "Gashekasheke Ii",
+    "name": "Gashekasheke II",
     "cell": "560303",
     "sector": "5603",
     "district": "56",
@@ -128508,7 +128508,7 @@
   },
   "56030307": {
     "type": "village",
-    "name": "Kivugangoma Ii",
+    "name": "Kivugangoma II",
     "cell": "560303",
     "sector": "5603",
     "district": "56",
@@ -129828,7 +129828,7 @@
   },
   "56090108": {
     "type": "village",
-    "name": "Munini Ii",
+    "name": "Munini II",
     "cell": "560901",
     "sector": "5609",
     "district": "56",
@@ -130508,7 +130508,7 @@
   },
   "56110403": {
     "type": "village",
-    "name": "Maswa Ii",
+    "name": "Maswa II",
     "cell": "561104",
     "sector": "5611",
     "district": "56",
@@ -130524,7 +130524,7 @@
   },
   "56110405": {
     "type": "village",
-    "name": "Rugenda Ii",
+    "name": "Rugenda II",
     "cell": "561104",
     "sector": "5611",
     "district": "56",
@@ -130564,7 +130564,7 @@
   },
   "56110504": {
     "type": "village",
-    "name": "Rwimpongo Ii",
+    "name": "Rwimpongo II",
     "cell": "561105",
     "sector": "5611",
     "district": "56",
@@ -130932,7 +130932,7 @@
   },
   "56130108": {
     "type": "village",
-    "name": "Mabuga Ii",
+    "name": "Mabuga II",
     "cell": "561301",
     "sector": "5613",
     "district": "56",
@@ -131812,7 +131812,7 @@
   },
   "57010503": {
     "type": "village",
-    "name": "Kagasa Ii",
+    "name": "Kagasa II",
     "cell": "570105",
     "sector": "5701",
     "district": "57",
@@ -131828,7 +131828,7 @@
   },
   "57010505": {
     "type": "village",
-    "name": "Karusine Ii",
+    "name": "Karusine II",
     "cell": "570105",
     "sector": "5701",
     "district": "57",
@@ -131860,7 +131860,7 @@
   },
   "57010509": {
     "type": "village",
-    "name": "Rweru Ii",
+    "name": "Rweru II",
     "cell": "570105",
     "sector": "5701",
     "district": "57",
@@ -132300,7 +132300,7 @@
   },
   "57030309": {
     "type": "village",
-    "name": "Pamba Ii",
+    "name": "Pamba II",
     "cell": "570303",
     "sector": "5703",
     "district": "57",
@@ -132348,7 +132348,7 @@
   },
   "57030406": {
     "type": "village",
-    "name": "Ntungamo Ii",
+    "name": "Ntungamo II",
     "cell": "570304",
     "sector": "5703",
     "district": "57",
@@ -132380,7 +132380,7 @@
   },
   "57030503": {
     "type": "village",
-    "name": "Mububaya Ii",
+    "name": "Mububaya II",
     "cell": "570305",
     "sector": "5703",
     "district": "57",
@@ -132428,7 +132428,7 @@
   },
   "57030509": {
     "type": "village",
-    "name": "Uwibiraro Ii",
+    "name": "Uwibiraro II",
     "cell": "570305",
     "sector": "5703",
     "district": "57",
@@ -133132,7 +133132,7 @@
   },
   "57050505": {
     "type": "village",
-    "name": "Rwimikoni Ii",
+    "name": "Rwimikoni II",
     "cell": "570505",
     "sector": "5705",
     "district": "57",
@@ -134300,7 +134300,7 @@
   },
   "57090302": {
     "type": "village",
-    "name": "Kagoma Ii",
+    "name": "Kagoma II",
     "cell": "570903",
     "sector": "5709",
     "district": "57",
@@ -134396,7 +134396,7 @@
   },
   "57100107": {
     "type": "village",
-    "name": "Nyarugati Ii",
+    "name": "Nyarugati II",
     "cell": "571001",
     "sector": "5710",
     "district": "57",
@@ -134628,7 +134628,7 @@
   },
   "57100502": {
     "type": "village",
-    "name": "Gasenga Ii",
+    "name": "Gasenga II",
     "cell": "571005",
     "sector": "5710",
     "district": "57",
@@ -134644,7 +134644,7 @@
   },
   "57100504": {
     "type": "village",
-    "name": "Gatare Ii",
+    "name": "Gatare II",
     "cell": "571005",
     "sector": "5710",
     "district": "57",
@@ -134652,7 +134652,7 @@
   },
   "57100505": {
     "type": "village",
-    "name": "Gatare Iii",
+    "name": "Gatare III",
     "cell": "571005",
     "sector": "5710",
     "district": "57",
@@ -134676,7 +134676,7 @@
   },
   "57100508": {
     "type": "village",
-    "name": "Nyamata Ii",
+    "name": "Nyamata II",
     "cell": "571005",
     "sector": "5710",
     "district": "57",
@@ -134692,7 +134692,7 @@
   },
   "57100510": {
     "type": "village",
-    "name": "Rugarama Ii",
+    "name": "Rugarama II",
     "cell": "571005",
     "sector": "5710",
     "district": "57",
@@ -134700,7 +134700,7 @@
   },
   "57100511": {
     "type": "village",
-    "name": "Rugarama Iii",
+    "name": "Rugarama III",
     "cell": "571005",
     "sector": "5710",
     "district": "57",
@@ -134716,7 +134716,7 @@
   },
   "57100513": {
     "type": "village",
-    "name": "Rwakibirizi Ii",
+    "name": "Rwakibirizi II",
     "cell": "571005",
     "sector": "5710",
     "district": "57",
@@ -135508,7 +135508,7 @@
   },
   "57130104": {
     "type": "village",
-    "name": "Masenga Ii",
+    "name": "Masenga II",
     "cell": "571301",
     "sector": "5713",
     "district": "57",
@@ -135756,7 +135756,7 @@
   },
   "57130505": {
     "type": "village",
-    "name": "Ruhuha Ii",
+    "name": "Ruhuha II",
     "cell": "571305",
     "sector": "5713",
     "district": "57",

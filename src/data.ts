@@ -18,7 +18,9 @@ export {
   getCells,
   getVillages,
   resolveAdminPath,
+  searchAdmin,
 } from './utils/admin.js';
+export type { AdminMatch } from './utils/admin.js';
 
 export type {
   AdminLevel,

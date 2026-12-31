@@ -8,16 +8,16 @@ Rwanda GIS data — provinces → districts → sectors → cells → **14,815 v
 ## Install
 
 ```bash
-npm install rwanda-geo-map leaflet react-leaflet
-# or
-yarn add rwanda-geo-map leaflet react-leaflet
+npm install github:PATRICKNDIZEYE/rwanda-geo-map leaflet react-leaflet
 ```
 
-Don't use the map component? The data utilities have no extra dependencies:
+Only need the data and the lookup functions? Leave out the map libraries and import from `rwanda-geo-map/data`:
 
 ```bash
-npm install rwanda-geo-map
+npm install github:PATRICKNDIZEYE/rwanda-geo-map
 ```
+
+The download is large because it includes every village boundary.
 
 ---
 
@@ -70,7 +70,7 @@ import { AdminSelect } from 'rwanda-geo-map';
   lookup={adminLookup}
   maxDepth="sector"
   onChange={(code, level, path) =>
-    console.log(code, level, path) // "20309", "sector", "Southern / Nyaruguru / Ngoma"
+    console.log(code, level, path) // "2309", "sector", "South/Amajyepfo / Nyaruguru / Ngoma"
   }
 />
 ```
@@ -145,12 +145,12 @@ import villages from 'rwanda-geo-map/data/villages';
 > **Note**: villages.json is ~62 MB uncompressed. Dynamic import / lazy-load recommended.
 
 ### admin-lookup.json
-Flat lookup of all 17,439 admin units:
+Flat lookup of all 17,416 admin units:
 
 ```js
 import lookup from 'rwanda-geo-map/data/admin-lookup';
-// lookup["203090601"] → { type: "village", name: "Agasaka", cell: "2030906", ... }
-// lookup["203"] → { type: "district", name: "Nyaruguru", province: "02" }
+// lookup["23090601"] → { type: "village", name: "Agasaka", cell: "230906", ... }
+// lookup["23"] → { type: "district", name: "Nyaruguru", province: "2" }
 ```
 
 ---
@@ -171,16 +171,29 @@ import {
 import lookup from 'rwanda-geo-map/data/admin-lookup';
 
 getProvinces(lookup);
-// [{ code: "01", name: "City of Kigali" }, ...]
+// [{ code: "5", name: "East/Iburasirazuba" }, ...]
 
-getDistricts(lookup, "02"); // filtered to Southern Province
-getSectors(lookup, "203");
-getCells(lookup, "20309");
-getVillages(lookup, "2030906");
+getDistricts(lookup, "2"); // filtered to Southern Province
+getSectors(lookup, "23");
+getCells(lookup, "2309");
+getVillages(lookup, "230906");
 
-resolveAdminPath(lookup, "203090601");
-// "Southern / Nyaruguru / Ngoma / Rubona / Agasaka"
+resolveAdminPath(lookup, "23090601");
+// "South/Amajyepfo / Nyaruguru / Ngoma / Rubona / Agasaka"
 ```
+
+---
+
+### Finding a place by name
+
+```ts
+import { searchAdmin } from 'rwanda-geo-map/data';
+
+searchAdmin(lookup, 'kabeza', { level: 'village', limit: 5 });
+// [{ code, name: "Kabeza", level: "village", path: "... / Kabeza" }, ...]
+```
+
+Exact names come first, then names that start with the text. Leave out `level` to search everything.
 
 ---
 
@@ -205,12 +218,12 @@ The script reprojects coordinates from `TM_Rwanda` (EPSG Transverse Mercator, ce
 ```
 Province (5)
   └── District (30)
-        └── Sector (416)
-              └── Cell (2148)
+        └── Sector (417)
+              └── Cell (2149)
                     └── Village (14,815)
 ```
 
-Province codes: `01` (City of Kigali), `02` (Southern), `03` (Western), `04` (Northern), `05` (Eastern).
+Province codes: `1` (City of Kigali), `2` (Southern), `3` (Western), `4` (Northern), `5` (Eastern). A district code starts with its province's code, a sector code with its district's, and so on.
 
 ---
 
@@ -220,3 +233,14 @@ Village boundaries from Rwanda Natural Resources Authority (RNRA), originally pr
 
 ---
 
+### Known issue
+
+Three of the 14,815 villages in `villages.json` carry the wrong province code or name, as they do in the source. They are in Nyarugenge, Ngororero and Kayonza districts. `admin-lookup.json` is correct, so prefer it when you need a village's province.
+
+## Development
+
+```bash
+npm install
+npm run typecheck
+npm test          # builds, then checks the functions and the data
+```

@@ -21,7 +21,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/azultech/rwanda-geo-map"
+    "url": "git+https://github.com/PATRICKNDIZEYE/rwanda-geo-map.git"
   },
   "type": "module",
   "main": "./dist/index.cjs",
@@ -50,7 +50,9 @@
     "build": "tsup",
     "dev": "tsup --watch",
     "convert": "node scripts/convert-shapefile.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "prepare": "tsup"
   },
   "peerDependencies": {
     "leaflet": ">=1.7",
