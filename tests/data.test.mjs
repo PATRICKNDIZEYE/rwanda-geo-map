@@ -27,3 +27,10 @@ test('gives the five provinces five different names', () => {
   const names = entries.filter(([, e]) => e.type === 'province').map(([, e]) => e.name);
   assert.equal(new Set(names).size, 5);
 });
+
+test('writes names cleanly', () => {
+  for (const [code, { name }] of entries) {
+    assert.equal(name, name.trim().replace(/\s+/g, ' '), `${code} has stray spaces`);
+    assert.doesNotMatch(name, / (Ii|Iii|Iv|Vi|Vii|Viii|Ix)$/, `${code} has a badly written numeral`);
+  }
+});
